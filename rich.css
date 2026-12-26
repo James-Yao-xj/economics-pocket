@@ -1,0 +1,147 @@
+.rich-copy {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  max-width: 100%;
+}
+.rich-copy .katex {
+  font-size: 1.06em;
+}
+.rich-equation,
+.rich-inline,
+.rich-table {
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+  vertical-align: middle;
+  scrollbar-width: thin;
+}
+.rich-equation {
+  display: block;
+  padding: 0.5em 0;
+}
+.rich-inline {
+  display: inline-block;
+  padding: 0.08em 0;
+}
+.rich-equation .katex-display {
+  margin: 0;
+  width: max-content;
+  min-width: 100%;
+}
+.rich-context,
+.rich-explanation {
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.75;
+  font-weight: 400;
+  color: var(--ink);
+}
+.rich-context {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+.rich-explanation details {
+  margin-top: 12px;
+  border-top: 1px solid #e6edea;
+}
+.rich-context summary,
+.rich-explanation summary {
+  list-style: none;
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 600;
+  font-size: 15px;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.rich-context summary::-webkit-details-marker,
+.rich-explanation summary::-webkit-details-marker {
+  display: none;
+}
+.rich-context summary::after,
+.rich-explanation summary::after {
+  content: "";
+  margin-right: 6px;
+  width: 7px;
+  height: 7px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+.rich-context[open] summary::after,
+.rich-explanation details[open] summary::after {
+  transform: rotate(225deg);
+}
+.rich-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.rich-table td,
+.rich-table th {
+  padding: 6px;
+  border-bottom: 1px solid #e6edea;
+  text-align: center;
+  white-space: nowrap;
+}
+.rich-guide h3 {
+  font-size: 16px;
+  margin: 14px 0 6px;
+}
+.rich-guide h3:first-child {
+  margin-top: 4px;
+}
+.rich-guide dl,
+.rich-guide figure {
+  margin: 0;
+}
+.rich-guide dt {
+  font-weight: 600;
+}
+.rich-guide dd {
+  color: var(--muted);
+  margin: 0 0 10px;
+}
+.rich-guide ol {
+  margin: 0;
+  padding-left: 1.5em;
+}
+.rich-guide li {
+  margin: 0.45em 0;
+}
+.rich-guide li::marker {
+  color: var(--green);
+  font-weight: 600;
+}
+.rich-guide figure {
+  margin-top: 18px;
+  font-size: 14px;
+}
+.rich-guide .figure-title {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+}
+.rich-guide .axis {
+  display: block;
+  color: var(--muted);
+}
+.rich-guide .horizontal {
+  text-align: right;
+}
+.rich-guide figure > svg {
+  display: block;
+  width: 100%;
+}
+.rich-guide .legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 10px 0;
+}
+.rich-guide .line-name > svg {
+  margin-right: 6px;
+}
