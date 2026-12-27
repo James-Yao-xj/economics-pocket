@@ -111,7 +111,7 @@ function home() {
     "<header><h1>经济学原理</h1>" +
     btn("me", icon("flame") + "连续学习 " + streak() + " 天", "streak") +
     "</header>" +
-    '<section class="hero"><img src="bird.svg" alt=""><div class="daily">' +
+    '<section class="hero"><img src="bird.svg?v=pop1" alt=""><div class="daily">' +
     btn("goal", "今日目标 " + icon("edit")) +
     '<div class="score">' +
     n +
@@ -457,7 +457,7 @@ function advance() {
   let a = Object.values(run.answers),
     good = a.filter((v) => v.ok).length;
   main.innerHTML =
-    '<section class="end"><img src="bird.svg" alt=""><h1>本组练习结束</h1><p>掌握 ' +
+    '<section class="end"><img src="bird.svg?v=pop1" alt=""><h1>本组练习结束</h1><p>掌握 ' +
     good +
     "　·　待复习 " +
     (a.length - good) +

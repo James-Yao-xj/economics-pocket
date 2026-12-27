@@ -43,13 +43,13 @@
 }
 .rich-explanation details {
   margin-top: 12px;
-  border-top: 1px solid #e6edea;
+  border-top: 1px solid var(--line);
 }
 .rich-context summary,
 .rich-explanation summary {
   list-style: none;
   cursor: pointer;
-  color: var(--green);
+  color: var(--accent);
   font-weight: 600;
   font-size: 15px;
   min-height: 46px;
@@ -83,7 +83,7 @@
 .rich-table td,
 .rich-table th {
   padding: 6px;
-  border-bottom: 1px solid #e6edea;
+  border-bottom: 1px solid var(--line);
   text-align: center;
   white-space: nowrap;
 }
@@ -113,7 +113,7 @@
   margin: 0.45em 0;
 }
 .rich-guide li::marker {
-  color: var(--green);
+  color: var(--accent);
   font-weight: 600;
 }
 .rich-guide figure {
