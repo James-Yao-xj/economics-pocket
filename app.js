@@ -72,7 +72,7 @@ function streak() {
 }
 const groups = ["概念选择题", "应用题", "计算题"];
 const pdf =
-  '<a class="pdf" href="economics.pdf?v=original16" download="经济学原理-计算题原题与参考解.pdf">' +
+  '<a class="pdf" href="economics.pdf?v=original16b" download="经济学原理-计算题原题与参考解.pdf">' +
   icon("down") +
   "计算大题不会？看这！</a>";
 const bar = (p) =>
